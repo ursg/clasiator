@@ -5,6 +5,11 @@ Clasiator - Common Lisp bindings and tools for Vlasiator outputs
 Clasiator is a set of tools for loading, processing and analzying Vlasiator output files.
 [Vlasiator](https://github.com/fmihpc/vlasiator) is a hybrid-kinetic simulatino code for space plasmas.
 
+Note that the common lisp bindings are very rudimentary at the moment. Much
+more bindings in [Python](https://github.com/fmihpc/analysator) and
+[Julia](https://github.com/henry2004y/Vlasiator.jl) exist and should be
+preferred for production use.
+
 ## Installation
 
 Clasiator is distributed as an ASDF. It is most easily installed via Quicklisp:
